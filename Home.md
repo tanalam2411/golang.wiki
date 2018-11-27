@@ -4,7 +4,7 @@ Learning Go
 2. [Golang projects](https://github.com/tanalam2411/golang/wiki/2.-Golang-projects)
 3. [Golang-Packages](https://github.com/tanalam2411/golang/wiki/3.-Golang-Packages)
 4. [Companies](https://github.com/tanalam2411/golang/wiki/4.-Companies)
-5. [Golang FreeBSD setup](https://github.com/tanalam2411/golang/wiki/4.-Golang-FreeBSD-setup)
+5. [Golang FreeBSD setup](https://github.com/tanalam2411/golang/wiki/5.-Golang-FreeBSD-setup)
 6. [GoSublime plugin intigration with Sublime3 on Ubuntu](https://github.com/tanalam2411/golang/wiki/3.-GoSublime-plugin-intigration-with-Sublime3-on-Ubuntu)
 
 
