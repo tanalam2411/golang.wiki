@@ -31,3 +31,6 @@ ________________________________________________________________________-
 Notes:
 - In go values are passed to channel not reference, so pointers can't be passed to channels.
 - If multiple process are listening to the channel, once one process reads the data from channel its gone(pop operation)
+- Goroutines are not thread, they are light weight thread. They are in size of kbs so we can have thousands or millions of goroutines are a time.
+- Go is by default synchronous I/O.
+ 
