@@ -30,3 +30,4 @@ Sharing Memory
 ________________________________________________________________________-
 Notes:
 - In go values are passed to channel not reference, so pointers can't be passed to channels.
+- If multiple process are listening to the channel, once one process reads the data from channel its gone(pop operation)
