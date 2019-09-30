@@ -19,6 +19,12 @@ Following modifications are Fine without a major version change:
 **Version Zero (v0)**
 Immature packages that doesn't offer any API stability guarantees.
 
+___________________________________________________________________
+Proposal -
+1) *Import compatibility rule* - Newer versions of a package with a given import path should be backwards-compatible with older versions.
+2) *Minimal version selection* - To choose which package versions are used in a given build.
+3) *Go module* - A group of packages versioned as a single unit and that declare the minimum requirements that must be satisfied by their dependencies. 
+4) Define how to retrofit all this into the existing go command.
 
 
 
