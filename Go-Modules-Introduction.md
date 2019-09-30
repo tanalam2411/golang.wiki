@@ -26,6 +26,13 @@ Proposal -
 3) *Go module* - A group of packages versioned as a single unit and that declare the minimum requirements that must be satisfied by their dependencies. 
 4) Define how to retrofit all this into the existing go command.
 
+___________________________________________________________________
+**Go Module**
+- Is a collection of packages sharing common import path prefix(module path).
+- Module is the unit of versioning, and module versions are written as semantic version strings.
+- `go.mod` - contains minimum version requirements of other modules it depends on.
+
+
 
 
 
