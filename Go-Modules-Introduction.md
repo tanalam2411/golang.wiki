@@ -37,6 +37,11 @@ ___________________________________________________________________
 - Go modules also supports referring to specific commit but not recommended.
   - It names untagged commits with format `v0.0.0-yyyymmddhhmmss-commit`.
 - Modules are always zip archives served over HTTP. 
+- Build commands, like `go build, go install, go run, go test` will resolve new dependencies on demand, all require is to add an import to the Go source code and build the code.
+- End of `GOPATH` as a required place to work on Go code.
+
+Note:-
+As `go.mod` file includes the full module path and also defines the version of every dependency in use, a directory with `go.mod` file marks the root of a directory tree that serves as a self-contained work space, separate from any other such directories.
 
 
 
