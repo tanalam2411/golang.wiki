@@ -31,6 +31,9 @@ ___________________________________________________________________
 - Is a collection of packages sharing common import path prefix(module path).
 - Module is the unit of versioning, and module versions are written as semantic version strings.
 - `go.mod` - contains minimum version requirements of other modules it depends on.
+- A build of a module itself will always use the specific versions of required dependencies listed in the `go.mod` file.
+  - As a part of larger build, it will only use a newer version if something else in the build requires it.
+- It is encouraged to tag releases with `semantic` versions.
 
 
 
