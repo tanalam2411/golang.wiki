@@ -33,7 +33,11 @@ ___________________________________________________________________
 - `go.mod` - contains minimum version requirements of other modules it depends on.
 - A build of a module itself will always use the specific versions of required dependencies listed in the `go.mod` file.
   - As a part of larger build, it will only use a newer version if something else in the build requires it.
-- It is encouraged to tag releases with `semantic` versions.
+- It is encouraged to tag releases with `semantic` versions. 
+- Go modules also supports referring to specific commit but not recommended.
+  - It names untagged commits with format `v0.0.0-yyyymmddhhmmss-commit`.
+- Modules are always zip archives served over HTTP. 
+
 
 
 
