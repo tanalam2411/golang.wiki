@@ -5,7 +5,7 @@
 
 ______________________________________________________________________________________________
 GO Modules
-  - [Introduction](https://github.com/tanalam2411/golang/wiki/Go-Modules-Introduction)
+  - [Introduction](https://github.com/tanalam2411/golang/wiki/GM-Go-Modules-Introduction)
 
 
 
