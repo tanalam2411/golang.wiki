@@ -58,5 +58,6 @@ To do
 2) https://sum.golang.org/
 3) https://golang.org/cmd/go [All module related topics]
 4) https://go.googlesource.com/proposal/+/master/design/24301-versioned-go.md
+5) https://blog.golang.org/using-go-modules
 
 
