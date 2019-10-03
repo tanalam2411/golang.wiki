@@ -8,6 +8,7 @@ GO Modules
   - [Introduction](https://github.com/tanalam2411/golang/wiki/GM-Go-Modules-Introduction)
   - [A Tour of Versioned Go (vgo)](https://github.com/tanalam2411/golang/wiki/GM-A-Tour-of-Versioned-Go-(vgo))
   - [Semantic Import Versioning](https://github.com/tanalam2411/golang/wiki/GM-Semantic-Import-Versioning)
+  - [Minimal Version Selection](https://github.com/tanalam2411/golang/wiki/GM-Minimal-Version-Selection)
 
 
 
