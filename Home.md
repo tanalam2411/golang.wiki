@@ -11,6 +11,7 @@ GO Modules
   - [Minimal Version Selection](https://github.com/tanalam2411/golang/wiki/GM-Minimal-Version-Selection)
   - [Reproducible, Verifiable, Verified Builds](https://github.com/tanalam2411/golang/wiki/GM-Reproducible,-Verifiable,-Verified-Builds)
   - [Defining Go Modules](https://github.com/tanalam2411/golang/wiki/GM-Defining-Go-Modules)
+  - [Must Watch](https://www.youtube.com/watch?v=OrMA16ASz2U&list=PL69nYSiGNLP21oW3hbLyjjj4XhrwKxH2R&index=10&t=0s)
 
 
 
