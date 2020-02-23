@@ -14,7 +14,9 @@ GO Modules
   - [Must Watch](https://www.youtube.com/watch?v=OrMA16ASz2U&list=PL69nYSiGNLP21oW3hbLyjjj4XhrwKxH2R&index=10&t=0s)
 
 
-
+______________________________________________________________________________________________
+Blogs
+- [Understanding Go Interfaces](https://github.com/tanalam2411/golang/wiki/Blogs-Understanding-Go-Interfaces)
 ______________________________________________________________________________________________
 Upgrading golang version
 - [Upgrading Golang Version Ubuntu](https://github.com/tanalam2411/golang/wiki/UGV-Upgrading-Golang-Version-Ubuntu)
