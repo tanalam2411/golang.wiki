@@ -12,7 +12,7 @@
         func (n Number) Positive() bool {
             return n > 0
         }
-     ```
+      ```
 
   - abstract types - there is only one abstract type in go, i.e. `interface`.
     - It describes behaviour instead of layout in memory.
@@ -21,10 +21,11 @@
         type Positiver interface {
             Positive()
         }
-     ```    
+      ```    
+
     - Here, we have not passed number, so any concrete type that implements `Positive` method is of type `Positiver`.
-    - Tow interfaces:
-        ```go
+    - Two interfaces:
+    ```go
 	type Reader interface {
 		Read(b []byte) (int, error)
 	}
@@ -32,7 +33,7 @@
 	type Writer interface {
 		Write(b []byte) (int, error)
 	}
-        ```
+    ```
     - So our interfaces are sets of those concrete types:
         - `io.Writer`: {*gzip.Writer, }
         - `io.Reader`: {*strings.Reader, }
