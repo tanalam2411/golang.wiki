@@ -46,3 +46,19 @@
 	}
     ```
 
+- Why do we use interfaces?
+  - writing generic algorithms
+  - hiding implementation details
+  - providing interception points
+
+- **The bigger the interface the weaker the abstraction.**
+  - If the functions defined within the interface is of concrete type, then the abstraction becomes weaker.
+
+- Abstract Data Types:
+
+
+
+
+-----
+[ref](https://www.youtube.com/watch?v=F4wUrj6pmSI)
+
